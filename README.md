@@ -77,7 +77,7 @@ A commercial website template marketplace featuring a dynamic storefront, admini
 A responsive artist portfolio featuring content management, artwork galleries, and individual artwork presentations.
 
 - [Live website](https://chelsearose.art/)
-- [GitHub repository](https://github.com/BRoseFE/chelsea-portfolio-dark-gallery)
+- [GitHub repository](https://github.com/BRoseFE/chelsea-portfolio-showcase)
 
 ### Developer Portfolio
 
